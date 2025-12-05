@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coockie Clicker</title>
+    <link rel="icon" type="image/x-icon" href="/Assets/Image/favicon_biscuit.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script> 
+</head>
+<body>
+    <div class="Background">
+        <img src="/Assets/Image/Fond_Biscuit2.png" alt="">
+        <div class="game-area">
+            <div class="zone-biscuit-container">
+                <div class="stats-container">
+                    <div class="NMB-biscuit">
+                        <h1 id="biscuit-count">Biscuit: <span id="biscuit-number">0</span></h1>
+                    </div>
+                    <div class="biscuit-sec">
+                        <h2 id="biscuit-per-sec">Par sec: <span id="bps-number">0</span></h2>
+                    </div>
+                    <div class="biscuit-click">
+                        <h2 id="biscuit-per-click">Par click: <span id="bpc-number">1</span></h2>
+                    </div>
+                </div>
+                <div class="zone-biscuit">
+                    <img id="main-biscuit" src="Assets/Image/Biscuit_Principal.png" alt="Biscuit principal">
+                </div>
+            </div>
+            <div class="zone-amelioration">
+                <h2>Amelioration</h2>
+                <div class="amelioration-list">
+                    <div class="upgrade-item" data-upgrade="cursor">
+                        <h3>Acheter un curseur</h3>
+                        
+                        <button id="upgrade-cursor" class="cursor-btn">
+                            <span class="cost-cursor">50</span> biscuits
+                            <span id="cursor-count" class="count-display">0</span>
+                        </button>
+                    </div>
+                    <div class="upgrade-item" data-upgrade="power">
+                        <h3>Augmenter la puissance des click</h3>
+                        
+                        <button id="upgrade-power" class="power-btn">
+                            <span class="cost-power">10</span> biscuits
+                            <span id="power-count" class="count-display">1</span>
+                        </button>
+                    </div>
+                    <div class="save-section">
+                        <button id="save-button" class="save-btn">
+                            Sauvegarder
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
